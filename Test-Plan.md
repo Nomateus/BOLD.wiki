@@ -23,15 +23,24 @@ Mateusz Nowicki
 `Kosz` section (https://app.interviewme.pl/dashboard/trash)  
 `Dokumenty` section (https://app.interviewme.pl/dashboard/documents)  
 
-
 ### 3. RISKS
 
 ### 4. ENVIRONMENT
 
-### 
+### 5. TESTING STRATEGY
 
-
-### x. BUGS
+### x. RESOURCES
+* Test cases - TestRail
+* Browser - Chrome 93.0.4577.63 (64-bit)
+* Screenshots - ShareX
+* Devices - Windows 10 OS PC
+### x. BUGS REPORT  
+Bugs will be reported in JIRA. It will be helpful in determining causes of the errors and correcting them. Defects will be classified into four categories such as: 
+* Critical/blocker
+* Major
+* Minor
+* Trivial 
+Each bug report includes summary of the problem. location of the defect, steps to reproduce the eror, frequency, severity and additional information if needed. 
 ### x. DELIVERABLES
-Test plan  
-Bug reports
+* Test plan  
+* Bug reports
