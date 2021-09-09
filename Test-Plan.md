@@ -40,6 +40,9 @@ Testing types that will not be performed:
 * Compatibility Testing
 * Regression Testing
 * Security Testing
+* Load Testing
+* Stress Testing
+* Performance Testing
 
 ### 6. RESOURCES
 * Test cases - TestRail
