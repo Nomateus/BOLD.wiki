@@ -2,7 +2,7 @@
 > Prepared by: Mateusz Nowicki
 > 09/09/2021
 ### 1. INTRODUCTION
-The Test Plan has been created to explain the test approach to team members. It includes the objectives, scope, risks and environment requirements.
+The Test Plan has been created to explain the test approach to team members. It includes the objectives, scope, risks, resources and environment requirements.
 
 1.1. OBJECTIVES  
 This Test Plan describes how to test basic functionalities for logged-in user on app.inverviewme.pl. It will be used as a manual during testing works for QA engineers, developers or project managers.  
@@ -25,6 +25,7 @@ Mateusz Nowicki
 
 ### 3. RISKS
 
+
 ### 4. ENVIRONMENT
 
 ### 5. TESTING STRATEGY
@@ -33,14 +34,18 @@ Mateusz Nowicki
 * Test cases - TestRail
 * Browser - Chrome 93.0.4577.63 (64-bit)
 * Screenshots - ShareX
-* Devices - Windows 10 OS PC
+* Devices - Desktop / Windows 10 OS 
 ### x. BUGS REPORT  
 Bugs will be reported in JIRA. It will be helpful in determining causes of the errors and correcting them. Defects will be classified into four categories such as: 
 * Critical/blocker
 * Major
 * Minor
 * Trivial 
-Each bug report includes summary of the problem. location of the defect, steps to reproduce the eror, frequency, severity and additional information if needed. 
+Each bug report includes summary of the problem. location of the defect, steps to reproduce the error, frequency, severity and additional information if needed.  
+
+### x. AUTOMATION TOOLS
+Automation tools are not required for this project however QA engineer will select the most suitable test cases for future automation.
 ### x. DELIVERABLES
-* Test plan  
+* Test Plan 
+* Test cases 
 * Bug reports
