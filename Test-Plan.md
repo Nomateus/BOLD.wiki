@@ -11,16 +11,27 @@ This Test Plan describes how to test basic functionalities for logged-in user on
 Mateusz Nowicki
 
 ### 2. SCOPE
-2.1
+2.1 Features to be tested:  
+`Konto` section and all features inside this section (https://app.interviewme.pl/dashboard/account)  
+`Profil` section and all features inside this section(https://app.interviewme.pl/dashboard/profile)  
+`Ofert Pracy` section and all features inside this section(https://app.interviewme.pl/dashboard/job-offers)
 
-2.2
+2.2 Features not to be tested (out-of-scope):  
+`Log in` and `log out` features.  
+`Pulpit` section (https://app.interviewme.pl/dashboard/main)  
+`Plany` section (https://app.interviewme.pl/dashboard/plans)  
+`Kosz` section (https://app.interviewme.pl/dashboard/trash)  
+`Dokumenty` section (https://app.interviewme.pl/dashboard/documents)  
+
 
 ### 3. RISKS
 
 ### 4. ENVIRONMENT
 
+### 
+
 
 ### x. BUGS
 ### x. DELIVERABLES
-Test plan
+Test plan  
 Bug reports
