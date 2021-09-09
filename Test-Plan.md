@@ -25,6 +25,8 @@ Mateusz Nowicki
 
 ### 3. RISKS
 
+There are no schedule or personnel risks. Because there are no specific requirements delivered to the QA engineer expected results in test cases may differ from actual expectations of the product owner. Thus a complexity of test cases may not be the best in terms of quality.
+
 
 ### 4. ENVIRONMENT
 Tests will be performed on https://app.interviewme.pl/ website with testing credentials that are delivered. 
