@@ -4,10 +4,10 @@
 ### 1. INTRODUCTION
 The Test Plan has been created to explain the test approach to team members. It includes the objectives, scope, risks and environment requirements.
 
-1.1. OBJECTIVES
-This Test Plan was developed to test basic functionalities for logged-in user on app.inverviewme.pl.
+1.1. OBJECTIVES  
+This Test Plan describes how to test basic functionalities for logged-in user on app.inverviewme.pl. It will be used as a manual during testing works for QA engineers, developers or project managers.  
 
-1.2. TEAM MEMEBERS
+1.2. TEAM MEMEBERS  
 Mateusz Nowicki
 
 ### 2. SCOPE
@@ -18,3 +18,9 @@ Mateusz Nowicki
 ### 3. RISKS
 
 ### 4. ENVIRONMENT
+
+
+### x. BUGS
+### x. DELIVERABLES
+Test plan
+Bug reports
