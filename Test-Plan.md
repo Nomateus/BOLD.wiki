@@ -27,15 +27,24 @@ Mateusz Nowicki
 
 
 ### 4. ENVIRONMENT
+Tests will be performed on https://app.interviewme.pl/ website with testing credentials that are delivered. 
 
 ### 5. TESTING STRATEGY
+The following main testing types that will be performed:
+* Functional Testing
+* UI Testing  
 
-### x. RESOURCES
+Testing types that will not be performed:
+* Compatibility Testing
+* Regression Testing
+* Security Testing
+
+### 6. RESOURCES
 * Test cases - TestRail
 * Browser - Chrome 93.0.4577.63 (64-bit)
 * Screenshots - ShareX
 * Devices - Desktop / Windows 10 OS 
-### x. BUGS REPORT  
+### 7. BUGS REPORT  
 Bugs will be reported in JIRA. It will be helpful in determining causes of the errors and correcting them. Defects will be classified into four categories such as: 
 * Critical/blocker
 * Major
@@ -43,9 +52,9 @@ Bugs will be reported in JIRA. It will be helpful in determining causes of the e
 * Trivial 
 Each bug report includes summary of the problem. location of the defect, steps to reproduce the error, frequency, severity and additional information if needed.  
 
-### x. AUTOMATION TOOLS
+### 8. AUTOMATION TOOLS
 Automation tools are not required for this project however QA engineer will select the most suitable test cases for future automation.
-### x. DELIVERABLES
+### 9. DELIVERABLES
 * Test Plan 
 * Test cases 
 * Bug reports
